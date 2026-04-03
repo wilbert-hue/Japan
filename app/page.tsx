@@ -15,6 +15,7 @@ import { CompetitiveIntelligence } from '@/components/charts/CompetitiveIntellig
 import CustomerIntelligenceHeatmap from '@/components/charts/CustomerIntelligenceHeatmap'
 import DistributorsIntelligence from '@/components/charts/DistributorsIntelligenceTable'
 import CustomerIntelligenceDatabase from '@/components/charts/CustomerIntelligenceDatabase'
+import CustomerIntelligencePropositions from '@/components/charts/CustomerIntelligencePropositions'
 import { InsightsPanel } from '@/components/InsightsPanel'
 import { FilterPresets } from '@/components/filters/FilterPresets'
 import { ChartGroupSelector } from '@/components/filters/ChartGroupSelector'
@@ -31,7 +32,7 @@ export default function DashboardPage() {
   const { setData, setLoading, setError, data, isLoading, error, filters, selectedChartGroup, dashboardName } = useDashboardStore()
   const [mounted, setMounted] = useState(false)
   const [hasCheckedStore, setHasCheckedStore] = useState(false)
-  const [activeTab, setActiveTab] = useState<'bar' | 'line' | 'heatmap' | 'table' | 'waterfall' | 'bubble' | 'competitive-intelligence' | 'customer-intelligence' | 'customer-intelligence-database'>('bar')
+  const [activeTab, setActiveTab] = useState<'bar' | 'line' | 'heatmap' | 'table' | 'waterfall' | 'bubble' | 'competitive-intelligence' | 'customer-intelligence' | 'customer-intelligence-database' | 'customer-intelligence-propositions'>('bar')
   const [showInsights, setShowInsights] = useState(false)
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [viewMode, setViewMode] = useState<'tabs' | 'vertical'>('tabs')
@@ -55,7 +56,8 @@ export default function DashboardPage() {
     'bubble': 'bubble',
     'competitive-intelligence': 'competitive-intelligence',
     'customer-intelligence': 'customer-intelligence',
-    'customer-intelligence-database': 'customer-intelligence-database'
+    'customer-intelligence-database': 'customer-intelligence-database',
+    'customer-intelligence-propositions': 'customer-intelligence-propositions'
   }
 
   // Auto-switch to first available tab when chart group changes
@@ -204,7 +206,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Global Normothermic Machine Perfusion Market'}
+                {dashboardName || 'Japan Mechanical Engineering And Embedded Engineering Services Outsourcing Market'}
               </h2>
             </div>
           </div>
@@ -216,6 +218,12 @@ export default function DashboardPage() {
           <GlobalKPICards />
         </div>
 
+        {/* Disclaimer Note */}
+        <div className="mb-6 px-4 py-2 bg-yellow-50 border border-yellow-200 rounded-md">
+          <p className="text-xs text-yellow-800 font-medium">
+            NOTE: All the data in the dashboard is demo data. No real world data is related to this.
+          </p>
+        </div>
 
         <div className="grid grid-cols-12 gap-6">
           {/* Sidebar - Enhanced Filter Panel */}
@@ -398,6 +406,18 @@ export default function DashboardPage() {
                             👤 Customer Intelligence
                           </button>
                         )}
+                        {isChartVisible('customer-intelligence-propositions') && (
+                          <button
+                            onClick={() => setActiveTab('customer-intelligence-propositions')}
+                            className={`px-6 py-3 text-sm font-medium border-b-2 transition-colors ${
+                              activeTab === 'customer-intelligence-propositions'
+                                ? 'border-blue-500 text-blue-600'
+                                : 'border-transparent text-black hover:text-black hover:border-gray-300'
+                            }`}
+                          >
+                            👥 Customer Intelligence
+                          </button>
+                        )}
                       </>
                     )}
                   </nav>
@@ -513,6 +533,12 @@ export default function DashboardPage() {
                         />
                       </div>
                     )}
+
+                    {activeTab === 'customer-intelligence-propositions' && (
+                      <div id="customer-intelligence-propositions-chart">
+                        <CustomerIntelligencePropositions />
+                      </div>
+                    )}
                   </>
                 ) : (
                   <div className="space-y-8">
@@ -610,6 +636,12 @@ export default function DashboardPage() {
                           title="Customer Intelligence Database"
                           height={600}
                         />
+                      </div>
+                    )}
+
+                    {isChartVisible('customer-intelligence-propositions') && (
+                      <div className="border-b pb-8">
+                        <CustomerIntelligencePropositions />
                       </div>
                     )}
                   </div>

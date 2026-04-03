@@ -1,63 +1,95 @@
 {
-  "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
-    },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
-    },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
-    },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
-    },
-    "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
+  "Japan": {
+    "By Service Type": {
+      "Mechanical Engineering Services": {
+        "Product Design & Development": {
+          "Concept design & system architecture": {},
+          "3D CAD modeling & detailed design": {},
+          "Component & assembly engineering": {},
+          "Design optimization & cost engineering": {}
+        },
+        "Analysis & Simulation (CAE)": {
+          "Structural (FEA) analysis": {},
+          "Thermal & CFD analysis": {},
+          "NVH, fatigue & durability analysis": {},
+          "Motion & multi-body simulation": {}
+        },
+        "Manufacturing & Industrial Engineering": {
+          "Process engineering & production planning": {},
+          "Tooling, fixtures & BIW support": {},
+          "Plant layout & line optimization": {},
+          "DFM / DFA": {}
+        },
+        "Prototyping & Testing": {
+          "Rapid & functional prototyping": {},
+          "Physical validation & lab testing": {},
+          "Material testing & field validation": {}
+        },
+        "Lifecycle & Sustenance Engineering": {
+          "Engineering change management": {},
+          "Value engineering & cost reduction": {},
+          "Reverse engineering": {},
+          "Obsolescence & legacy support": {}
+        }
       },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
-      },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
+      "Embedded Engineering Services": {
+        "Embedded Software & Firmware": {
+          "Firmware & device driver development": {},
+          "RTOS & middleware development": {},
+          "Application software development": {}
+        },
+        "Hardware & Electronics Design": {
+          "PCB design & circuit development": {},
+          "Power electronics": {},
+          "Sensor & actuator integration": {}
+        },
+        "ECU & Control Systems": {
+          "ECU architecture & development": {},
+          "Control algorithms & model-based design": {},
+          "AUTOSAR & calibration": {}
+        },
+        "Connectivity & Integration": {
+          "Automotive & industrial protocols (CAN, LIN, etc.)": {},
+          "Wireless & IoT integration": {},
+          "Telematics & gateway systems": {}
+        },
+        "Testing & Validation": {
+          "Unit, integration & system testing": {},
+          "HIL and SIL testing": {},
+          "Debugging & automation frameworks": {}
+        },
+        "Functional Safety & Cybersecurity": {
+          "Functional safety standard": {},
+          "Risk assessment & compliance": {},
+          "Embedded cybersecurity": {}
+        },
+        "System Integration & Lifecycle Support": {
+          "Hardware-software integration": {},
+          "System validation & optimization": {},
+          "OTA updates & maintenance": {}
+        }
       }
+    },
+    "By Engagement Model": {
+      "Project-Based Services": {},
+      "Staff Augmentation and Dedicated Teams": {},
+      "Managed Engineering Services": {},
+      "Build-Operate-Transfer (BOT)": {}
+    },
+    "By Delivery Model": {
+      "Onsite": {},
+      "Offshore": {},
+      "Hybrid": {}
+    },
+    "By End-Use Industry": {
+      "Automotive & Mobility": {},
+      "Industrial Equipment & Automation": {},
+      "Semiconductor & Electronics": {},
+      "Medical Devices": {},
+      "Aerospace & Defense": {},
+      "Energy & Utilities": {},
+      "Telecom Infrastructure": {},
+      "Consumer Devices": {}
     }
   }
 }

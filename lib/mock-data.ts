@@ -29,13 +29,13 @@ export function createMockData(): ComparisonData {
     },
     dimensions: {
       geographies: {
-        global: ['Global'],
+        global: [],
         regions: [],
-        countries: {},
-        all_geographies: ['Global']
+        countries: { 'Japan': ['Japan'] },
+        all_geographies: ['Japan']
       },
       segments: {
-        'By End-Use*Product Type': {
+        'By Service Type': {
           type: 'hierarchical',
           items: [],
           hierarchy: {},
@@ -43,6 +43,21 @@ export function createMockData(): ComparisonData {
           b2c_hierarchy: {},
           b2b_items: [],
           b2c_items: []
+        },
+        'By Engagement Model': {
+          type: 'flat',
+          items: ['Project-Based Services', 'Staff Augmentation and Dedicated Teams', 'Managed Engineering Services', 'Build-Operate-Transfer (BOT)'],
+          hierarchy: {},
+        },
+        'By Delivery Model': {
+          type: 'flat',
+          items: ['Onsite', 'Offshore', 'Hybrid'],
+          hierarchy: {},
+        },
+        'By End-Use Industry': {
+          type: 'flat',
+          items: ['Automotive & Mobility', 'Industrial Equipment & Automation', 'Semiconductor & Electronics', 'Medical Devices', 'Aerospace & Defense', 'Energy & Utilities', 'Telecom Infrastructure', 'Consumer Devices'],
+          hierarchy: {},
         }
       }
     },
